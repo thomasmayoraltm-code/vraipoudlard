@@ -15,7 +15,7 @@ public class Joueur {
         // Sorts connus au depart
         sorts.add(new Sort("Expelliarmus", 0));
         sorts.add(new Sort("Wingardium Leviosa", -10));
-        // TODO (TP branches) : ajouter ici un nouveau sort, par exemple Stupefix
+        sorts.add(new Sort("endoloris", -50));
     }
 
     public String getNom() { return nom; }
