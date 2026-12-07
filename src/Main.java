@@ -10,7 +10,7 @@ public class Main {
 
     public static void main(String[] args) {
         Joueur harry = new Joueur("Harry", 100, vitesseJoueur);
-        Monstre troll = new Monstre("Troll", 120, 3);
+        Monstre troll = new Monstre("Troll", 300, 3);
         new Jeu(harry, troll).lancer();
     }
 }
