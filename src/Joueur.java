@@ -16,6 +16,7 @@ public class Joueur {
         sorts.add(new Sort("Expelliarmus", 0));
         sorts.add(new Sort("Wingardium Leviosa", -10));
         sorts.add(new Sort("endoloris", -50));
+        sorts.add(new Sort("Stupefix", 20));
     }
 
     public String getNom() { return nom; }
