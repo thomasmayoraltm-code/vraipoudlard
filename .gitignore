@@ -1,0 +1,7 @@
+*.class
+*.ctxt
+.vscode/
+out/
+bin/
+.DS_Store
+*.log

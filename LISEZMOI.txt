@@ -1,0 +1,15 @@
+JEU POUDLARD - Duel a Poudlard (support de la formation Git & GitHub)
+
+AVANT LA FORMATION (a faire chez vous) :
+ 1. Installer Git : https://git-scm.com/downloads
+ 2. Installer le JDK (17 ou plus) et VS Code
+ 3. Dans VS Code, installer l'extension "Extension Pack for Java"
+ 4. Extraire ce zip dans un dossier simple (ex : Documents/JeuPoudlard)
+ 5. Creer votre compte GitHub (github.com > Sign up)
+ 6. Verifier : ouvrir le terminal (Ctrl + ~) et taper  git --version  puis  java -version
+
+TESTER LE JEU :
+ - Dans VS Code, ouvrir src/Main.java puis cliquer sur "Run" au-dessus de main
+ - OU dans le terminal :  javac -d out src/*.java   puis   java -cp out Main
+
+Ne modifiez rien avant le debut de la formation !
